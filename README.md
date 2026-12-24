@@ -1,5 +1,7 @@
 # AI Web Baseline Assistant
 
+[![CodeQL](https://github.com/tahadeab/ai-webbaseline-assistant/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/ai-webbaseline-assistant/actions/workflows/codeql.yml)
+
 AI Web Baseline Assistant is a developer-focused study workspace that turns technical notes into practical learning assets. It combines document summarization, active-recall flashcards, knowledge-check quizzes, and Web Baseline feature discovery in one focused interface.
 
 ## Why this project exists
